@@ -49,6 +49,10 @@ struct AppSettings: View {
                 Text("Bug reports, feature requests & contributions are always welcome!")
                     .secondary()
             }
+            
+            Section {
+                PrivacyPolicyButton()
+            }
         }
         .navigationTitle("Settings")
         .formStyle(.grouped)
