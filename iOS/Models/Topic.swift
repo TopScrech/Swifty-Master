@@ -89,12 +89,19 @@ enum Topic: String, Identifiable, CaseIterable, Codable {
         rawValue
     }
     
+    /// The stable English title used for deep links and decoding stored topics
     var name: String {
-        metadata.title
+        metadata.title.key
     }
     
     var localizedName: LocalizedStringKey {
         LocalizedStringKey(name)
+    }
+    
+    /// Matches both the English and the localized title
+    func matches(_ query: String) -> Bool {
+        name.localizedStandardContains(query) ||
+        String(localized: metadata.title).localizedStandardContains(query)
     }
     
     init(from decoder: Decoder) throws {

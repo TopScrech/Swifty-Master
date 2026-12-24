@@ -8,7 +8,7 @@ struct TopicMappingTests {
         for topic in Topic.allCases {
             let metadata = topic.metadata
             
-            #expect(!metadata.title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, "\(topic.id) has no title")
+            #expect(!topic.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, "\(topic.id) has no title")
             #expect(Category.allCases.contains(metadata.category), "\(topic.name) has an unknown category")
             #expect(!metadata.icon.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, "\(topic.name) has no icon")
             
