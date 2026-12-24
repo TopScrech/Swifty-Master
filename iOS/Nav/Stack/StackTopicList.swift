@@ -1,18 +1,18 @@
 import ScrechKit
+import FanControlAd
 
 struct StackTopicList: View {
     @Environment(DataModel.self) private var dataModel
     @EnvironmentObject private var store: ValueStore
     
     private let promotedTopics = [Topic.sfSymbolsExplorer]
-    private let fanControlURL = URL(string: "https://fancontrol.dev?source=swifty-master")!
     
     var body: some View {
         @Bindable var dataModel = dataModel
         let promotedTopicSet = Set(promotedTopics)
         
         List {
-            AdView(title: "FanControl", subtitle: "Keep Your Mac Cool and Quiet", url: fanControlURL)
+            FanControlAdView(source: "swifty-master")
             
             let visiblePromotedTopics = promotedTopics.filter {
                 dataModel.searchPrompt.isEmpty || $0.name.localizedStandardContains(dataModel.searchPrompt)
