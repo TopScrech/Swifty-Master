@@ -24,7 +24,7 @@ final class DataModel {
         } else {
             Category.allCases.filter {
                 topics(in: $0, excluding: excludedTopics).contains {
-                    $0.name.localizedStandardContains(searchPrompt)
+                    $0.matches(searchPrompt)
                 }
             }
         }
@@ -52,7 +52,7 @@ final class DataModel {
             return categoryTopics
         } else {
             return categoryTopics.filter {
-                $0.name.localizedStandardContains(searchPrompt)
+                $0.matches(searchPrompt)
             }
         }
     }

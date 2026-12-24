@@ -1,7 +1,7 @@
 import Foundation
 
 struct TopicMetadata {
-    let title: String
+    let title: LocalizedStringResource
     let category: Category
     let icon: String
     let docs: [TopicDocType]
@@ -9,7 +9,7 @@ struct TopicMetadata {
     let isSpecialExperience: Bool
     
     init(
-        title: String,
+        title: LocalizedStringResource,
         category: Category,
         icon: String,
         docs: [TopicDocType] = [],

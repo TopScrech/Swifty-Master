@@ -1,11 +1,11 @@
 import ScrechKit
 
 struct TopicDisclosureGroup<Content: View>: View {
-    private let title: String
+    private let title: LocalizedStringKey
     private let content: () -> Content
     
     init(
-        _ title: String,
+        _ title: LocalizedStringKey,
         isExpanded: Bool = false,
         @ViewBuilder content: @escaping () -> Content
     ) {

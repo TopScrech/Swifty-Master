@@ -6,13 +6,13 @@ struct TopicDocType: Identifiable {
     }
     
     let name: String
-    let details: String?
+    let details: LocalizedStringResource?
     let url: String
     let downloadURL: String?
     
     init(
         _ name: String,
-        details: String? = nil,
+        details: LocalizedStringResource? = nil,
         url: String,
         downloadURL: String? = nil
     ) {
