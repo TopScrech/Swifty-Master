@@ -8,7 +8,7 @@ struct TopicDismiss: View {
     var body: some View {
         VStack(spacing: 20) {
             Text(highlightOccurrences(
-                in: "You can programmatically go back from any view or close a sheet using the dismiss() environment method",
+                in: String(localized: "You can programmatically go back from any view or close a sheet using the dismiss() environment method"),
                 target: "dismiss",
                 color: Color(0xA167E6)
             ))
@@ -22,7 +22,7 @@ struct TopicDismiss: View {
             TopicHeading("Hide native back button")
             
             Text(highlightOccurrences(
-                in: "Don't worry, you can also disable the native dismiss button by using the view modifier called .navigationBarBackButtonHidden()",
+                in: String(localized: "Don't worry, you can also disable the native dismiss button by using the view modifier called .navigationBarBackButtonHidden()"),
                 target: "navigationBarBackButtonHidden",
                 color: Color(0xA167E6)
             ))

@@ -9,10 +9,18 @@ nonisolated struct SFSymbolCategory: Decodable, Identifiable, Hashable, Sendable
     }
     
     var title: String {
-        Self.titles[key] ?? key.capitalized
+        Self.title(for: key)
     }
     
-    private static let titles = [
+    static func title(for key: String) -> String {
+        guard let title = titles[key] else {
+            return key.capitalized
+        }
+        
+        return String(localized: title)
+    }
+    
+    private static let titles: [String: LocalizedStringResource] = [
         "all": "All",
         "whatsnew": "What's New",
         "draw": "Draw",

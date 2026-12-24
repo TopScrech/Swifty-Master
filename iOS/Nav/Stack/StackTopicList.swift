@@ -15,7 +15,7 @@ struct StackTopicList: View {
             FanControlAdView(source: "swifty-master")
             
             let visiblePromotedTopics = promotedTopics.filter {
-                dataModel.searchPrompt.isEmpty || $0.name.localizedStandardContains(dataModel.searchPrompt)
+                dataModel.searchPrompt.isEmpty || $0.matches(dataModel.searchPrompt)
             }
             
             if !visiblePromotedTopics.isEmpty {

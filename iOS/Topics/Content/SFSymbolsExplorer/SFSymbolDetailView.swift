@@ -21,7 +21,7 @@ struct SFSymbolDetailView: View {
             
             Section("Metadata") {
                 LabeledContent("Availability", value: symbol.availability)
-                LabeledContent("Categories", value: symbol.categories.joined(separator: ", "))
+                LabeledContent("Categories", value: symbol.categories.map(SFSymbolCategory.title).joined(separator: ", "))
                 
                 if !symbol.searchTerms.isEmpty {
                     LabeledContent("Search Terms", value: symbol.searchTerms.joined(separator: ", "))

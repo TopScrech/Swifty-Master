@@ -7,7 +7,7 @@ enum SFSymbolRenderingMode: String, CaseIterable, Identifiable {
         self
     }
     
-    var title: String {
+    var title: LocalizedStringKey {
         switch self {
         case .monochrome: "Monochrome"
         case .hierarchical: "Hierarchical"

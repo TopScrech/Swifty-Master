@@ -10,7 +10,7 @@ struct SFSymbolsCategoryPicker: View {
     }
     
     private var selectedTitle: String {
-        categories.first { $0.key == selectedCategory }?.title ?? "All"
+        SFSymbolCategory.title(for: selectedCategory)
     }
     
     var body: some View {
