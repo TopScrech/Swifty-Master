@@ -1,5 +1,5 @@
 {
-  "originHash" : "790407c740194d0c52e5f7fdbac8454b1a83c228db30f99dd5c2f2a5fadd1393",
+  "originHash" : "dd3a9b19cfa7c7233da8d720f9f008a3b9b147633e345ff5002b3a3b70739853",
   "pins" : [
     {
       "identity" : "appearance",
@@ -17,6 +17,15 @@
       "state" : {
         "branch" : "main",
         "revision" : "e69873ab1309c7b0fa7dae78df52ca7908fbbd21"
+      }
+    },
+    {
+      "identity" : "fancontrol-ad",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TopScrech/FanControl-ad",
+      "state" : {
+        "revision" : "431503bc14422e47e71c06e9b86670707e3adc3c",
+        "version" : "1.0.2"
       }
     },
     {
@@ -42,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/TopScrech/ScrechKit",
       "state" : {
-        "revision" : "004be44029271054abc914820d6cd9e345d5d878",
-        "version" : "1.0.17"
+        "revision" : "c8933a94b1b0cff9eec98d0a558a389eef269f69",
+        "version" : "1.0.18"
       }
     },
     {
